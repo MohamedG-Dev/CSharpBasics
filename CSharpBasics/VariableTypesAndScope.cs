@@ -1,18 +1,30 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace CSharpBasics
+﻿namespace CSharpBasics
 {
     /*
-     * 1. Local Variables: These variables are declared inside a method or a block of code and are only accessible within that method or block. They are created when the method is called and destroyed when the method exits.
-     * 2. Instance Variables: These variables are declared inside a class but outside
-     * 3. Static Variables: These variables are declared inside a class but outside any method and are shared among all instances of the class. They are created when the class is loaded and destroyed when the program ends.
-     * 4. Constants: These variables are declared with the 'const' keyword and their value cannot be changed after they are initialized. They are also shared among all instances of the class.
-     * 5. Readonly Variables: These variables are declared with the 'readonly' keyword and can only be assigned a value during declaration or in a constructor. They cannot be modified after that.
-     * 6. Parameters: These variables are declared in the method signature and are used to pass values to the method when it is called. They are created when the method is called and destroyed when the method exits.
+     * 1. Local Variables: These variables are declared inside a method or a block of code
+     *      and are only accessible within that method or block. They are created when the method is 
+     *      called and destroyed when the method exits.
+     *      
+     * 2. Instance Variables: These variables are declared inside a class but outside of methods 
+     *      and are associated with an instance of the class. They are created when an object of the 
+     *      class is instantiated and destroyed when the object is garbage collected.
+     *      
+     * 3. Static Variables: These variables are declared inside a class but outside any method and 
+     *      are shared among all instances of the class. They are created when the class is loaded 
+     *      and destroyed when the program ends.
+     *      
+     * 4. Constants: These variables are declared with the 'const' keyword and their value cannot be 
+     *      changed after they are initialized. They are also shared among all instances of the class.
+     *      
+     * 5. Readonly Variables: These variables are declared with the 'readonly' keyword and can only be 
+     *      assigned a value during declaration or in a constructor. They cannot be modified after that.
+     *      
+     * 6. Parameters: These variables are declared in the method signature and are used to pass values 
+     *      to the method when it is called. They are created when the method is called and destroyed 
+     *      when the method exits.
      * 
-     * Note:    Static variables and methods cannot be accessed through an instance of the class, they can only be accessed through the class name. 
+     * Note:    Static variables and methods cannot be accessed through an instance of the class,
+     *          they can only be accessed through the class name. 
      *          Instance variables and methods can be accessed through an instance of the class.
      * 
      */
